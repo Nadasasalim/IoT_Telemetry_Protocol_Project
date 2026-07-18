@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+venv_wsl/
+
+# Test output folder (new architecture)
+output/
+
+# Test scripts
+test_simulation.py
+
+# Legacy output folders (old architecture - can be deleted)
+captures/
+csvs/
+plots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
